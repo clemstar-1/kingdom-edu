@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="School CBT development, online and offline examinations, results management and digital school solutions by Kingdom Edu Consultant.">
+<title>Kingdom Edu Consultant | Smarter School Solutions</title>
+<style>
+:root{--navy:#102b55;--blue:#1769aa;--gold:#e3ad43;--ink:#17243a;--muted:#64748b;--pale:#f3f7fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:white;padding:15px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;letter-spacing:.3px;font-size:18px}.brand span{color:var(--gold)}.nav a{font-size:14px;text-decoration:none;color:#fff}
+.hero{background:linear-gradient(120deg,rgba(9,31,64,.97),rgba(23,105,170,.91));color:#fff;padding:76px 0 68px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-120px;top:-170px;box-shadow:0 0 0 45px rgba(255,255,255,.035),0 0 0 90px rgba(255,255,255,.025)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center;position:relative;z-index:1}
+.kicker{color:#ffd77f;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1.4px}
+.hero p{font-size:18px;color:#e8f0fa;max-width:650px;margin:0 0 25px}
+.cta{display:inline-block;background:var(--gold);color:#18243a;padding:14px 22px;border-radius:8px;text-decoration:none;font-weight:800}
+.hero-note{font-size:13px!important;color:#d5e2f2!important;margin-top:14px!important}
+.panel{background:#fff;color:var(--ink);padding:26px;border-radius:16px;box-shadow:0 18px 45px rgba(0,0,0,.2)}
+.panel h2{margin:0 0 5px;font-size:23px;color:var(--navy)}.panel>p{font-size:14px;color:var(--muted);margin:0 0 17px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+textarea{min-height:88px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(23,105,170,.15);border-color:var(--blue)}
+.submit{width:100%;border:0;border-radius:8px;background:var(--blue);color:white;font-weight:800;padding:14px;margin-top:17px;font-size:15px;cursor:pointer}
+.submit:hover{background:var(--navy)}.privacy{font-size:11px;color:var(--muted);margin:10px 0 0}
+section{padding:66px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 34px}.section-head h2{font-size:clamp(27px,3vw,36px);line-height:1.2;color:var(--navy);margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid #e2e8f0;border-radius:12px;padding:23px;background:white}.icon{width:42px;height:42px;border-radius:10px;background:#eaf3fc;color:var(--blue);display:grid;place-items:center;font-size:21px;font-weight:800}.card h3{font-size:18px;color:var(--navy);margin:13px 0 7px}.card p{font-size:14px;color:var(--muted);margin:0}
+.band{background:var(--pale)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:22px;background:#fff;border-radius:12px}.num{font-size:13px;color:var(--blue);font-weight:900;letter-spacing:1px}.step h3{margin:7px 0;color:var(--navy)}.step p{font-size:14px;color:var(--muted);margin:0}
+.bottom-cta{background:var(--navy);color:white;text-align:center;padding:54px 20px}.bottom-cta h2{font-size:30px;margin:0 0 8px}.bottom-cta p{color:#dbe7f5;margin:0 0 20px}
+footer{background:#091d39;color:#c7d4e5;padding:25px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}footer a{color:#fff}
+.nav-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+.nav-links .btn-line{border:1px solid rgba(255,255,255,.45);padding:7px 13px;border-radius:7px}
+.cta.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7);margin-left:10px}
+.pkgs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+.pkg{border:1px solid #e2e8f0;border-radius:12px;padding:24px;background:#fff;display:flex;flex-direction:column}
+.pkg.pop{border:2px solid var(--gold);box-shadow:0 10px 30px rgba(16,43,85,.1)}
+.pkg .tag{font-size:12px;font-weight:800;color:#8a5d00;background:#fff3d6;border-radius:20px;padding:3px 10px;align-self:flex-start;margin-bottom:8px}
+.pkg h3{margin:0 0 4px;font-size:20px;color:var(--navy)}.pkg .for{font-size:13px;color:var(--muted);margin:0 0 14px}
+.pkg ul{margin:0 0 18px;padding-left:18px;font-size:14px;flex:1}.pkg li{margin-bottom:7px}
+.pkg .choose{display:block;text-align:center;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:12px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit}
+.pkg .choose:hover{background:var(--navy)}
+.addons{margin-top:26px;background:var(--pale);border-radius:12px;padding:20px 24px;font-size:14px}.addons strong{color:var(--navy)}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.why div{background:#fff;border-radius:12px;padding:20px}.why h3{margin:0 0 6px;font-size:17px;color:var(--navy)}.why p{margin:0;font-size:14px;color:var(--muted)}
+.wa-direct{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#e9f9ef;border:1px solid #b7e8c7;border-radius:10px;padding:14px 16px;margin:0 0 18px;font-size:14px}.wa-direct a{background:#25d366;color:#fff;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:8px;white-space:nowrap}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:800;font-size:14px;padding:13px 18px;border-radius:30px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:50;display:none}
+@media(max-width:1000px){.pkgs{grid-template-columns:repeat(2,1fr)}.why{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){.nav-links .btn-line{display:inline-block}.nav-links a.hide-m{display:none}.pkgs,.why{grid-template-columns:1fr}.cta.alt{margin:12px 0 0}.hero-grid{grid-template-columns:1fr}.hero{padding:55px 0}.cards,.steps{grid-template-columns:1fr}.panel{max-width:600px}.hero p{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">KINGDOM <span>EDU</span> CONSULTANT</div><div class="nav-links">
+<a href="#packages" class="hide-m">PACKAGES</a>
+<a href="#" data-cbt="demo" class="hide-m">DEMO EXAM</a>
+<a href="#" data-cbt="student" class="btn-line">STUDENT LOGIN</a>
+<a href="#" data-cbt="teacher" class="btn-line hide-m">TEACHER LOGIN</a>
+<a href="#enquiry" class="hide-m">REQUEST A CONSULTATION</a>
+</div></div></header>
+
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<div class="kicker">Education technology & school solutions</div>
+<h1>Make School Examinations and Results Management Easier.</h1>
+<p>Practical digital solutions for primary schools, secondary schools and colleges — from computer-based testing to organised results and academic records.</p>
+<a class="cta" href="#enquiry">Request a School Consultation</a><a class="cta alt" href="#" data-cbt="demo">Try the Demo Exam</a>
+<p class="hero-note">School-focused solutions • Online and offline options • Tailored to your institution</p>
+</div>
+<div class="panel" id="enquiry">
+<h2>Tell Us What Your School Needs</h2>
+<p>Complete this short form. Our team can follow up by email or WhatsApp.</p>
+<div class="wa-direct"><span><strong>No email address?</strong> Message us directly on WhatsApp: 0814 858 7555</span><a href="#" id="waDirect" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<form action="https://formsubmit.co/1cf57a8b2d7e05eb73391676e35c00b5" method="POST">
+<input type="hidden" name="_subject" value="New Kingdom Edu Consultant website enquiry">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+<label for="fullname">Your name *</label>
+<input id="fullname" name="Name" autocomplete="name" required placeholder="Enter your full name">
+<label for="school">School or institution name *</label>
+<input id="school" name="School or Institution" required placeholder="Enter school name">
+<label for="role">Your role *</label>
+<select id="role" name="Your role" required>
+<option value="">Select your role</option><option>Proprietor / Proprietress</option><option>Principal / Head Teacher</option><option>College Administrator</option><option>ICT / Examination Officer</option><option>Other</option>
+</select>
+<label for="type">Institution type *</label>
+<select id="type" name="Institution type" required>
+<option value="">Select institution type</option><option>Primary school</option><option>Secondary school</option><option>College / Tertiary institution</option><option>Other</option>
+</select>
+<label for="students">Estimated number of students in your school *</label>
+<select id="students" name="Estimated number of students" required>
+<option value="">Select estimated student population</option>
+<option>Below 100 students</option>
+<option>100–300 students</option>
+<option>301–500 students</option>
+<option>501–1,000 students</option>
+<option>1,001–2,000 students</option>
+<option>2,001–5,000 students</option>
+<option>Above 5,000 students</option>
+<option>Not sure yet</option>
+</select>
+<label for="country">Country *</label>
+<select id="country" name="Country" required>
+<option value="">Select country</option><option>Nigeria</option><option>South Africa</option><option>Ghana</option><option>Other</option>
+</select>
+<label for="service">Service you are interested in *</label>
+<select id="service" name="Service requested" required>
+<option value="">Choose a service</option>
+<option>School CBT development and management</option>
+<option>Online CBT examination system</option>
+<option>Offline CBT examination system</option>
+<option>Online results creation and management</option>
+<option>Digital report cards</option>
+<option>Student database management</option>
+<option>Customised school portal</option>
+<option>More than one service / consultation</option>
+</select>
+<label for="package">CBT package you are interested in</label>
+<select id="package" name="CBT package">
+<option value="">Not sure yet</option><option>Basic CBT</option><option>Standard CBT</option><option>Exam Prep CBT</option><option>Full School Suite</option>
+</select>
+<label for="email">Your email address (optional if you add a WhatsApp number)</label>
+<input id="email" type="email" name="Email" autocomplete="email" placeholder="you@school.com">
+<label for="whatsapp">WhatsApp number (needed if you have no email)</label>
+<input id="whatsapp" type="tel" name="WhatsApp number (optional)" autocomplete="tel" placeholder="Include country code, e.g. +234 801 234 5678">
+<label for="details">Tell us a little about what you need (optional)</label>
+<textarea id="details" name="Additional details" placeholder="For example: number of students, preferred examination setup, or questions you have."></textarea>
+<button class="submit" id="submitButton" type="submit">SEND MY ENQUIRY</button>
+<p id="formStatus" role="status" aria-live="polite" style="display:none;color:#1769aa;font-size:13px;margin:10px 0 0">Sending your enquiry securely. Please wait...</p>
+<p class="privacy">By submitting, you agree that Kingdom Edu Consultant may use these details to respond to your enquiry. Please do not include passwords or sensitive student information.</p>
+</form>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="section-head"><h2>Digital Tools for Better School Administration</h2><p>Choose the support that fits your institution. Services can be discussed and tailored to your requirements.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">01</div><h3>School CBT Development</h3><p>Custom computer-based examination systems with online and offline options, based on your school's needs.</p></div>
+<div class="card"><div class="icon">02</div><h3>Examination Management</h3><p>Support with setting up and managing digital examinations for your students and institution.</p></div>
+<div class="card"><div class="icon">03</div><h3>Results Creation & Management</h3><p>Digital result processing and organised academic records to support school workflows.</p></div>
+<div class="card"><div class="icon">04</div><h3>Digital Report Cards</h3><p>Clear, professional electronic report cards for communicating student performance.</p></div>
+<div class="card"><div class="icon">05</div><h3>Student Database Solutions</h3><p>Structured student information management to help keep school records organised.</p></div>
+<div class="card"><div class="icon">06</div><h3>Custom School Portals</h3><p>Discuss a tailored portal or digital solution for your school's examination and administration needs.</p></div>
+</div>
+</div>
+</section>
+
+<section id="packages">
+<div class="wrap">
+<div class="section-head"><h2>CBT Packages for Schools</h2><p>Pick the package that fits your school. Every package can be adjusted to your needs. Request a quote for pricing.</p></div>
+<div class="pkgs">
+<div class="pkg"><h3>Basic CBT</h3><p class="for">Small schools and tutorial centres</p>
+<ul><li>Teacher uploads questions and sets exams</li><li>Students log in with an exam code</li><li>Timer, automatic marking, instant score</li><li>Scores sent to the teacher, class by class</li></ul>
+<button type="button" class="choose" data-pkg="Basic CBT">Request a quote</button></div>
+<div class="pkg pop"><span class="tag">Most chosen</span><h3>Standard CBT</h3><p class="for">Schools running termly tests and exams</p>
+<ul><li>Everything in Basic</li><li>Student login with ID and password</li><li>Question bank by subject and class (Basic 7 to SS3)</li><li>Questions and options shuffled for each student</li><li>Results exported to Excel or Google Sheets</li><li>Your school name and logo</li></ul>
+<button type="button" class="choose" data-pkg="Standard CBT">Request a quote</button></div>
+<div class="pkg"><h3>Exam Prep CBT</h3><p class="for">SS3 students and tutorial centres</p>
+<ul><li>JAMB, WAEC and NECO style practice</li><li>Answers with explanations</li><li>Subject combination mode like the real UTME</li><li>Weak-topic analysis for each student</li><li>Progress tracking and leaderboards</li></ul>
+<button type="button" class="choose" data-pkg="Exam Prep CBT">Request a quote</button></div>
+<div class="pkg"><h3>Full School Suite</h3><p class="for">Schools that want CBT and results in one place</p>
+<ul><li>Everything in Standard</li><li>Term results: CA and exam scores, positions, grades, annual score</li><li>Printable report cards</li><li>Admin, teacher and student dashboards</li><li>Built for 400+ students writing at the same time</li><li>Result codes saved so no score is lost</li></ul>
+<button type="button" class="choose" data-pkg="Full School Suite">Request a quote</button></div>
+</div>
+<div class="addons"><strong>Add-ons:</strong> Android app version &bull; custom school web address &bull; parent portal for viewing results &bull; question typing and formatting from your question banks &bull; staff training &bull; yearly maintenance and support.</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="section-head"><h2>Why Schools Use CBT</h2><p>Less paperwork for staff, faster feedback for students.</p></div>
+<div class="why">
+<div><h3>Instant marking</h3><p>Scores are ready the moment a student submits.</p></div>
+<div><h3>Less printing</h3><p>No question papers or answer sheets to print.</p></div>
+<div><h3>Fewer result errors</h3><p>Scores are calculated automatically and recorded in one place.</p></div>
+<div><h3>Harder to cheat</h3><p>Each student sees questions and options in a different order.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="section-head"><h2>A Straightforward Process</h2><p>Start with a conversation about your school's requirements.</p></div>
+<div class="steps">
+<div class="step"><div class="num">STEP 01</div><h3>Tell Us What You Need</h3><p>Send your enquiry using the form on this page.</p></div>
+<div class="step"><div class="num">STEP 02</div><h3>Discuss Your Requirements</h3><p>We can discuss your institution, preferred features and implementation needs.</p></div>
+<div class="step"><div class="num">STEP 03</div><h3>Plan Your Solution</h3><p>Receive information about a suitable service and the next steps.</p></div>
+</div>
+</div>
+</section>
+
+<div class="bottom-cta"><h2>Ready to Explore a Smarter School Workflow?</h2><p>Tell us about your institution and the digital support you are looking for.</p><a class="cta" href="#enquiry">ENQUIRE WITH KINGDOM EDU CONSULTANT</a></div>
+</main>
+
+<footer><div class="wrap foot"><div><strong>KINGDOM EDU CONSULTANT</strong><br>Empowering Schools Through Technology.</div><div>Email: <a href="mailto:kingdom.edu2026@gmail.com">kingdom.edu2026@gmail.com</a><br>WhatsApp: <a href="https://wa.me/2348148587555" target="_blank" rel="noopener">0814 858 7555</a></div><div>© <span id="year">2026</span> Kingdom Edu Consultant</div></div></footer>
+
+<a class="wa" id="waBtn" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<script>
+/* ===== EDIT THESE THREE THINGS ===== */
+const CBT_LINKS = {
+  demo: "cbt.html#demo",     // link to your demo exam, e.g. https://your-cbt.vercel.app/demo
+  student: "cbt.html",  // student login link
+  teacher: "cbt.html#teacher"   // teacher login link
+};
+const WHATSAPP_NUMBER = "2348148587555"; // 08148587555 in international format
+/* ==================================== */
+(function () {
+  document.querySelectorAll("[data-cbt]").forEach(function (a) {
+    var url = CBT_LINKS[a.getAttribute("data-cbt")];
+    if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+    else { a.href = "#enquiry"; }
+  });
+  var wa = document.getElementById("waBtn");
+  if (wa && WHATSAPP_NUMBER) {
+    wa.href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent("Hello Kingdom Edu Consultant, I would like to know more about your school CBT packages.");
+    wa.style.display = "block";
+    var wd = document.getElementById("waDirect");
+    if (wd) wd.href = wa.href;
+  }
+  document.querySelectorAll(".choose").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var sel = document.getElementById("package");
+      if (sel) sel.value = b.getAttribute("data-pkg");
+      var svc = document.getElementById("service");
+      if (svc && !svc.value) svc.value = "School CBT development and management";
+      document.getElementById("enquiry").scrollIntoView({behavior: "smooth"});
+      setTimeout(function(){ var n = document.getElementById("fullname"); if (n) n.focus({preventScroll:true}); }, 600);
+    });
+  });
+})();
+(function () {
+  const form = document.querySelector('#enquiry form');
+  const button = document.getElementById('submitButton');
+  const status = document.getElementById('formStatus');
+  if (!form || !button || !status) return;
+  form.addEventListener('submit', function (event) {
+    var em = document.getElementById('email'), wn = document.getElementById('whatsapp');
+    em.setCustomValidity(!em.value.trim() && !wn.value.trim() ? 'Please enter an email address or a WhatsApp number so we can reach you.' : '');
+    if (!form.checkValidity()) {
+      event.preventDefault();
+      form.reportValidity();
+      return;
+    }
+    button.disabled = true;
+    button.textContent = 'SENDING...';
+    status.style.display = 'block';
+  });
+})();
+</script>
+
+</body>
+</html>
